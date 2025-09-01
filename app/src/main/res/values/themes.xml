@@ -1,0 +1,14 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base app theme with NO action bar (so your own MaterialToolbar shows) -->
+    <style name="Base.Theme.PhoneShop" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize colors/overrides here if you want -->
+        <!-- Example:
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorSecondary">@color/teal_200</item>
+        -->
+    </style>
+
+    <!-- Public theme your app will use -->
+    <style name="Theme.PhoneShop" parent="Base.Theme.PhoneShop" />
+</resources>
